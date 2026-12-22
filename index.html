@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAQO GYM — 4-Հարկանի Մարզասրահի Կոնցեպտ</title>
+  <meta name="description" content="SAQO GYM — միջազգային ստանդարտների 4-հարկանի մինիմալիստական մարզասրահի ապագայի հայեցակարգ։">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&family=Noto+Sans+Armenian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SAQO GYM">
+        <span class="brand-mark"></span>
+        <span class="brand-text">SAQO <em>GYM</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#vision" data-i18n="nav.vision">Հայեցակարգ</a>
+        <a href="#floors" data-i18n="nav.floors">4 Հարկ</a>
+        <a href="#spaces" data-i18n="nav.spaces">Տարածքներ</a>
+        <a href="#coach" data-i18n="nav.coach">Մարզիչ</a>
+        <a href="#membership" data-i18n="nav.membership">Անդամակցություն</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Language switch">
+          <span class="lang-opt active" data-lang="hy">ՀԱՅ</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+        <a href="#waitlist" class="btn btn-sm btn-outline" data-i18n="nav.join">Միանալ</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-exterior.jpg" alt="SAQO GYM 4-story architectural flagship concept" id="heroImg">
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="eyebrow reveal" data-i18n="hero.eyebrow">ԵՐԵՎԱՆ • 4-ՀԱՐԿԱՆԻ ՖԼԱԳՄԱՆ ԿՈՆՑԵՊՏ</div>
+        <h1 class="hero-title reveal">
+          <span data-i18n="hero.title1">Ուժ։ Ճարտարապետություն։</span><br>
+          <span class="hero-accent" data-i18n="hero.title2">Հավասարակշռություն։</span>
+        </h1>
+        <p class="hero-sub reveal" data-i18n="hero.sub">
+          Միջազգային ստանդարտների նոր սերնդի մարզասրահի հայեցակարգ՝ 4 մասնագիտացված հարկով, մաքուր լույսով, պրեմիում սարքավորումներով և անհատական մարզչական մոտեցմամբ։
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#floors" class="btn btn-primary" data-i18n="hero.ctaPrimary">Բացահայտել 4 հարկերը</a>
+          <a href="https://www.instagram.com/saqo.__07/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4.5"></circle>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+            </svg>
+            <span>@saqo.__07</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="metrics-bar">
+      <div class="container metrics-grid">
+        <div class="metric reveal">
+          <div class="metric-value"><span data-count="4">0</span></div>
+          <div class="metric-label" data-i18n="metrics.floors">Մասնագիտացված հարկ</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric-value"><span data-count="3800">0</span><small> մ²</small></div>
+          <div class="metric-label" data-i18n="metrics.area">Նախագծային մակերես</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric-value"><span data-count="24">0</span><small>/7</small></div>
+          <div class="metric-label" data-i18n="metrics.hours">Ապագա աշխատանքային ռիթմ</div>
+        </div>
+        <div class="metric reveal">
+          <div class="metric-value"><span data-count="1">0</span></div>
+          <div class="metric-label" data-i18n="metrics.vision">Միասնական փիլիսոփայություն</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section vision" id="vision">
+      <div class="container vision-grid">
+        <div class="vision-copy reveal">
+          <div class="eyebrow" data-i18n="vision.eyebrow">ՀԱՅԵՑԱԿԱՐԳ</div>
+          <h2 class="section-title" data-i18n="vision.title">Ոչ թե պարզապես մարզասրահ, այլ կարգապահության տարածք</h2>
+          <p class="body-text" data-i18n="vision.p1">
+            SAQO GYM-ը ապագայի մարզական ակումբի նախագիծ է, որտեղ բետոնը, բնական փայտը և ճշգրիտ լուսավորությունը ստեղծում են հանգիստ, կենտրոնացված մթնոլորտ։
+          </p>
+          <p class="body-text" data-i18n="vision.p2">
+            Ամեն հարկ նախատեսված է մարմնի և մտքի կոնկրետ փուլի համար՝ առաջին հանդիպումից մինչև ուժային մարզում, տոկունության զարգացում և խորը վերականգնում։
+          </p>
+
+          <div class="vision-pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3 data-i18n="vision.pillar1Title">Ճարտարապետական լռություն</h3>
+                <p data-i18n="vision.pillar1Text">Ոչ մի ավելորդ աղմուկ կամ վիզուալ քաոս՝ միայն մաքուր ձևեր ու ճիշտ տարածություն։</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3 data-i18n="vision.pillar2Title">Միջազգային սարքավորումներ</h3>
+                <p data-i18n="vision.pillar2Text">Կալիբրացված ծանրաձողեր, մաքսիմալ անվտանգ հարթակներ և էրգոնոմիկ կարդիո գիծ։</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3 data-i18n="vision.pillar3Title">Լիարժեք վերականգնում</h3>
+                <p data-i18n="vision.pillar3Text">Ֆիննական սաունա, սառը լոգարան և բաց տեռաս՝ մարզումից հետո լիարժեք հանգստի համար։</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="vision-media reveal">
+          <div class="image-frame portrait">
+            <img src="assets/private-studio.jpg" alt="SAQO GYM minimalist dumbbells and concrete wall">
+          </div>
+          <div class="frame-caption">
+            <span data-i18n="vision.captionLeft">ՀԱՎԱՔԱԿԱՆ ՈՐԱԿ</span>
+            <span>CONCEPT 2026+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section floors-section" id="floors">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow" data-i18n="floors.eyebrow">ՃԱՐՏԱՐԱՊԵՏԱԿԱՆ ԿԱՌՈՒՑՎԱԾՔ</div>
+            <h2 class="section-title" data-i18n="floors.title">4 հարկ՝ 4 աշխարհ</h2>
+          </div>
+          <p class="section-lead" data-i18n="floors.lead">Ընտրիր հարկը՝ տեսնելու նախագծային տարածքը, գործառույթները և հիմնական տեխնիկական տվյալները։</p>
+        </div>
+
+        <div class="floor-tabs reveal" role="tablist" aria-label="Gym Floors">
+          <button class="floor-tab active" role="tab" aria-selected="true" data-floor="0" type="button">
+            <span class="tab-num">01</span>
+            <span class="tab-name" data-i18n="floors.f1Tab">Ընդունարան և Lounge</span>
+          </button>
+          <button class="floor-tab" role="tab" aria-selected="false" data-floor="1" type="button">
+            <span class="tab-num">02</span>
+            <span class="tab-name" data-i18n="floors.f2Tab">Ուժային Սրահ</span>
+          </button>
+          <button class="floor-tab" role="tab" aria-selected="false" data-floor="2" type="button">
+            <span class="tab-num">03</span>
+            <span class="tab-name" data-i18n="floors.f3Tab">Կարդիո և Տուրֆ</span>
+          </button>
+          <button class="floor-tab" role="tab" aria-selected="false" data-floor="3" type="button">
+            <span class="tab-num">04</span>
+            <span class="tab-name" data-i18n="floors.f4Tab">Սպա և Տանիք</span>
+          </button>
+        </div>
+
+        <div class="floor-stage reveal" id="floorStage">
+          <div class="floor-visual">
+            <img src="assets/floor-1-lounge.jpg" alt="Floor 1" id="floorImg" class="floor-img">
+            <div class="floor-badge" id="floorBadge">LEVEL 01 • 820 m²</div>
+          </div>
+
+          <div class="floor-info">
+            <div class="floor-index" id="floorIndex">01 / 04</div>
+            <h3 class="floor-name" id="floorName">Ընդունարան և Պրոտեին Lounge</h3>
+            <p class="body-text" id="floorDesc">
+              Հանգիստ մուտք՝ բնական քարե սեղանով, տաք փայտե շերտերով և մասնագիտացված պրոտեին ու էսպրեսո բարով։ Այստեղից է սկսվում մարզական օրվա ճիշտ տրամադրությունը։
+            </p>
+
+            <div class="floor-specs" id="floorSpecs"></div>
+
+            <div class="floor-nav">
+              <button class="circle-btn" id="prevFloor" type="button" aria-label="Previous floor">←</button>
+              <button class="circle-btn" id="nextFloor" type="button" aria-label="Next floor">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section spaces-section" id="spaces">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow" data-i18n="spaces.eyebrow">ՎԻԶՈՒԱԼ ԱՐԽԻՎ</div>
+            <h2 class="section-title" data-i18n="spaces.title">Նախագծային տարածքներ</h2>
+          </div>
+          <p class="section-lead" data-i18n="spaces.lead">Սեղմիր ցանկացած լուսանկարի վրա՝ ամբողջ էկրանով դիտելու համար։</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-card wide reveal" type="button" data-src="assets/hero-exterior.jpg" data-caption-hy="Ճակատային տեսք • 4-հարկանի կոնցեպտ" data-caption-en="Exterior Facade • 4-Story Concept">
+            <img src="assets/hero-exterior.jpg" alt="SAQO GYM exterior">
+            <span class="gallery-overlay"><span data-i18n="spaces.g1">Ճակատային տեսք • 4 հարկ</span></span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-src="assets/floor-2-strength.jpg" data-caption-hy="Հարկ 02 • Ուժային և օլիմպիական գոտի" data-caption-en="Floor 02 • Strength & Olympic Platforms">
+            <img src="assets/floor-2-strength.jpg" alt="Strength floor">
+            <span class="gallery-overlay"><span data-i18n="spaces.g2">Ուժային սրահ</span></span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-src="assets/floor-3-cardio.jpg" data-caption-hy="Հարկ 03 • Կարդիո մեզոնին և տուրֆ" data-caption-en="Floor 03 • Cardio Mezzanine & Turf">
+            <img src="assets/floor-3-cardio.jpg" alt="Cardio floor">
+            <span class="gallery-overlay"><span data-i18n="spaces.g3">Կարդիո և տուրֆ</span></span>
+          </button>
+
+          <button class="gallery-card reveal" type="button" data-src="assets/floor-1-lounge.jpg" data-caption-hy="Հարկ 01 • Ընդունարան և Lounge" data-caption-en="Floor 01 • Reception & Lounge">
+            <img src="assets/floor-1-lounge.jpg" alt="Lobby lounge">
+            <span class="gallery-overlay"><span data-i18n="spaces.g4">Ընդունարան և Lounge</span></span>
+          </button>
+
+          <button class="gallery-card wide reveal" type="button" data-src="assets/floor-4-spa.jpg" data-caption-hy="Հարկ 04 • Սաունա, սառը լոգարան և տանիք" data-caption-en="Floor 04 • Sauna, Cold Plunge & Rooftop">
+            <img src="assets/floor-4-spa.jpg" alt="Rooftop recovery spa">
+            <span class="gallery-overlay"><span data-i18n="spaces.g5">Վերականգնողական սպա և տանիք</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coach-section" id="coach">
+      <div class="container coach-grid">
+        <div class="coach-photo-wrap reveal">
+          <div class="coach-frame" id="coachFrame">
+            <img src="assets/saqo-trainer.jpg" alt="SAQO — Founder & Head Coach" id="coachPhoto" onerror="this.remove(); document.getElementById('coachFallback').classList.add('visible');">
+            <div class="coach-fallback" id="coachFallback">
+              <div class="monogram">S</div>
+              <div class="fallback-meta">
+                <span>SAQO</span>
+                <small data-i18n="coach.photoHint">Տեղադրիր լուսանկարը՝ assets/saqo-trainer.jpg</small>
+              </div>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/saqo.__07/" target="_blank" rel="noopener noreferrer" class="coach-ig-pill">
+            <span>Instagram</span>
+            <strong>@saqo.__07 ↗</strong>
+          </a>
+        </div>
+
+        <div class="coach-copy reveal">
+          <div class="eyebrow" data-i18n="coach.eyebrow">ՀԻՄՆԱԴԻՐ ԵՎ ԳԼԽԱՎՈՐ ՄԱՐԶԻՉ</div>
+          <h2 class="section-title">SAQO</h2>
+          <p class="body-text" data-i18n="coach.bio">
+            Այս նախագիծը կառուցվում է մեկ պարզ սկզբունքի շուրջ՝ կայուն կարգապահությունը և ճիշտ տեխնիկան փոխում են ոչ միայն մարմինը, այլև մտածելակերպը։ Ապագա SAQO GYM-ը լինելու է այդ մոտեցման ֆիզիկական արտացոլումը։
+          </p>
+
+          <div class="coach-stats">
+            <div>
+              <strong>1:1</strong>
+              <span data-i18n="coach.s1">Անհատական ծրագրեր</span>
+            </div>
+            <div>
+              <strong>PRO</strong>
+              <span data-i18n="coach.s2">Տեխնիկայի վերահսկում</span>
+            </div>
+            <div>
+              <strong>365</strong>
+              <span data-i18n="coach.s3">Կարգապահության ռիթմ</span>
+            </div>
+          </div>
+
+          <div class="coach-actions">
+            <a href="https://www.instagram.com/saqo.__07/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="coach.igBtn">Դիտել Instagram-ում</a>
+            <a href="#waitlist" class="btn btn-outline" data-i18n="coach.bookBtn">Գրանցվել առաջին հոսքին</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reels-section" id="reels">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow" data-i18n="reels.eyebrow">ՄԱՐԶՄԱՆ ԸՆԹԱՑՔ</div>
+            <h2 class="section-title" data-i18n="reels.title">Իրական կարգապահություն</h2>
+          </div>
+          <p class="section-lead" data-i18n="reels.lead">Ուժային մարզումներ և բռնցքամարտի տեխնիկական աշխատանք՝ անմիջապես @saqo.__07 էջից։</p>
+        </div>
+
+        <div class="reels-grid">
+          <article class="reel-card reveal">
+            <div class="reel-media">
+              <video src="assets/saqo-strength.mp4" poster="assets/saqo-strength-poster.jpg" autoplay loop muted playsinline preload="metadata"></video>
+              <div class="reel-scrim"></div>
+              <div class="reel-controls">
+                <button class="reel-btn reel-play" type="button" aria-label="Play or pause">❚❚</button>
+                <button class="reel-btn reel-mute" type="button" aria-label="Toggle sound">🔇</button>
+              </div>
+              <div class="reel-caption">
+                <span class="reel-tag">01 • STRENGTH</span>
+                <h3 data-i18n="reels.r1Title">Ուժային տեխնիկա</h3>
+                <p data-i18n="reels.r1Desc">Վերահսկվող ծանրաբեռնվածություն և մաքուր շարժման տեմպ։</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card reveal">
+            <div class="reel-media">
+              <video src="assets/saqo-boxing.mp4" poster="assets/saqo-boxing-poster.jpg" autoplay loop muted playsinline preload="metadata"></video>
+              <div class="reel-scrim"></div>
+              <div class="reel-controls">
+                <button class="reel-btn reel-play" type="button" aria-label="Play or pause">❚❚</button>
+                <button class="reel-btn reel-mute" type="button" aria-label="Toggle sound">🔇</button>
+              </div>
+              <div class="reel-caption">
+                <span class="reel-tag">02 • BOXING</span>
+                <h3 data-i18n="reels.r2Title">Ռինգ և թաթերի աշխատանք</h3>
+                <p data-i18n="reels.r2Desc">Արագություն, ռեակցիա և դիմացկունություն՝ իրական պրակտիկայում։</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section membership-section" id="membership">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="eyebrow" data-i18n="mem.eyebrow">ԱՆԴԱՄԱԿՑՈՒԹՅԱՆ ԿՈՆՑԵՊՏ</div>
+            <h2 class="section-title" data-i18n="mem.title">Անդամակցության ձևաչափեր</h2>
+          </div>
+
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button class="billing-btn active" data-cycle="monthly" type="button" data-i18n="mem.monthly">Ամսական</button>
+            <button class="billing-btn" data-cycle="annual" type="button" data-i18n="mem.annual">Տարեկան (-15%)</button>
+          </div>
+        </div>
+
+        <p class="concept-note reveal" data-i18n="mem.note">Նախնական կոնցեպտային փաթեթներ՝ ապագա ակումբի բացման պլանավորման համար։ Վերջնական արժեքները կհաստատվեն մեկնարկի պահին։</p>
+
+        <div class="plans-grid">
+          <article class="plan-card reveal">
+            <div class="plan-tier">01 • ESSENTIAL</div>
+            <h3 data-i18n="mem.p1Name">Հիմնական</h3>
+            <div class="plan-price"><span data-price-monthly="45,000" data-price-annual="38,250">45,000</span> <small>֏ / <span data-i18n="mem.perMonth">ամիս</span></small></div>
+            <ul class="plan-list">
+              <li data-i18n="mem.p1i1">Մուտք 2-րդ և 3-րդ հարկեր</li>
+              <li data-i18n="mem.p1i2">Ամենօրյա ազատ մարզումներ</li>
+              <li data-i18n="mem.p1i3">Սկզբնական մարմնի վերլուծություն</li>
+              <li data-i18n="mem.p1i4">Հանդերձարան և ցնցուղներ</li>
+            </ul>
+            <button class="btn btn-outline btn-block" data-select-plan="Essential" type="button" data-i18n="mem.select">Ընտրել փաթեթը</button>
+          </article>
+
+          <article class="plan-card featured reveal">
+            <div class="plan-badge" data-i18n="mem.popular">ԱՄԵՆԱՊԱՀԱՆՋՎԱԾ</div>
+            <div class="plan-tier">02 • PERFORMANCE</div>
+            <h3 data-i18n="mem.p2Name">Պրոֆեսիոնալ</h3>
+            <div class="plan-price"><span data-price-monthly="75,000" data-price-annual="63,750">75,000</span> <small>֏ / <span data-i18n="mem.perMonth">ամիս</span></small></div>
+            <ul class="plan-list">
+              <li data-i18n="mem.p2i1">Ամբողջական մուտք բոլոր 4 հարկեր</li>
+              <li data-i18n="mem.p2i2">Սաունա, սառը լոգարան և տանիք</li>
+              <li data-i18n="mem.p2i3">2 անհատական մարզում ամսական</li>
+              <li data-i18n="mem.p2i4">Անհատական սննդակարգի ուղեցույց</li>
+            </ul>
+            <button class="btn btn-primary btn-block" data-select-plan="Performance" type="button" data-i18n="mem.select">Ընտրել փաթեթը</button>
+          </article>
+
+          <article class="plan-card reveal">
+            <div class="plan-tier">03 • FOUNDING</div>
+            <h3 data-i18n="mem.p3Name">Հիմնադիր անդամ</h3>
+            <div class="plan-price"><span data-price-monthly="120,000" data-price-annual="102,000">120,000</span> <small>֏ / <span data-i18n="mem.perMonth">ամիս</span></small></div>
+            <ul class="plan-list">
+              <li data-i18n="mem.p3i1">Անսահմանափակ մուտք 4 հարկ + VIP սրահ</li>
+              <li data-i18n="mem.p3i2">Անձնական պահարան և լվացքի ծառայություն</li>
+              <li data-i18n="mem.p3i3">8 անհատական մարզում Սաքոյի թիմի հետ</li>
+              <li data-i18n="mem.p3i4">Մշտական հիմնադիր անդամի կարգավիճակ</li>
+            </ul>
+            <button class="btn btn-outline btn-block" data-select-plan="Founding Member" type="button" data-i18n="mem.select">Ընտրել փաթեթը</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section waitlist-section" id="waitlist">
+      <div class="container waitlist-grid">
+        <div class="waitlist-copy reveal">
+          <div class="eyebrow" data-i18n="wait.eyebrow">ՆԱԽՆԱԿԱՆ ԳՐԱՆՑՈՒՄ</div>
+          <h2 class="section-title" data-i18n="wait.title">Եղիր առաջինների շարքում</h2>
+          <p class="body-text" data-i18n="wait.desc">
+            Թող քո տվյալները՝ ծրագրի առաջընթացին հետևելու և բացման ժամանակ հիմնադիր անդամի հատուկ հրավեր ստանալու համար։
+          </p>
+          <div class="wait-meta">
+            <div>
+              <span class="meta-label" data-i18n="wait.locLabel">ՏԱՐԱԾՔ</span>
+              <span data-i18n="wait.locVal">Երևան, Հայաստան (կոնցեպտ)</span>
+            </div>
+            <div>
+              <span class="meta-label">INSTAGRAM</span>
+              <a href="https://www.instagram.com/saqo.__07/" target="_blank" rel="noopener noreferrer">@saqo.__07</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="waitlist-form reveal" id="waitlistForm" novalidate>
+          <div class="field">
+            <label for="wlName" data-i18n="wait.nameLabel">Անուն, ազգանուն</label>
+            <input id="wlName" type="text" required placeholder="Օրինակ՝ Արամ Պետրոսյան">
+          </div>
+          <div class="field">
+            <label for="wlContact" data-i18n="wait.contactLabel">Հեռախոս կամ Instagram</label>
+            <input id="wlContact" type="text" required placeholder="+374 XX XXX XXX կամ @username">
+          </div>
+          <div class="field">
+            <label for="wlPlan" data-i18n="wait.planLabel">Հետաքրքրող փաթեթ</label>
+            <select id="wlPlan">
+              <option value="Essential">Essential</option>
+              <option value="Performance" selected>Performance</option>
+              <option value="Founding Member">Founding Member</option>
+            </select>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" data-i18n="wait.submit">Գրանցվել սպասացուցակում</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark"></span>
+        <span>SAQO <em>GYM</em></span>
+      </div>
+      <div class="footer-note" data-i18n="footer.note">4-հարկանի մարզասրահի ապագայի կոնցեպտ • © 2026 SAQO GYM</div>
+      <a href="https://www.instagram.com/saqo.__07/" target="_blank" rel="noopener noreferrer" class="footer-ig">@saqo.__07 ↗</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close">×</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
